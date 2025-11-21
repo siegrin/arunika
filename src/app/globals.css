@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 260 50% 98%; /* cream: #F5F2EA */
+    --foreground: 10 30% 19%; /* darkBrown: #3E2723 */
+
+    --card: 260 50% 98%;
+    --card-foreground: 10 30% 19%;
+
+    --popover: 260 50% 98%;
+    --popover-foreground: 10 30% 19%;
+
+    --primary: 19 56% 53%; /* terracotta: #C86B46 */
+    --primary-foreground: 40 33% 98%;
+
+    --secondary: 82 34% 39%; /* olive: #5F6F3A */
+    --secondary-foreground: 48 33% 98%;
+
+    --muted: 20 17% 85%; /* sand: #D7CCC8 */
+    --muted-foreground: 10 25% 45%;
+
+    --accent: 82 34% 39%; /* olive */
+    --accent-foreground: 48 33% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 20 17% 85%; /* sand */
+    --input: 20 17% 85%;
+    --ring: 19 56% 53%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 10 30% 19%; /* darkBrown */
+    --foreground: 260 50% 98%; /* cream */
+    --card: 10 30% 22%;
+    --card-foreground: 260 50% 98%;
+    --popover: 10 30% 19%;
+    --popover-foreground: 260 50% 98%;
+    --primary: 19 56% 53%;
+    --primary-foreground: 40 33% 98%;
+    --secondary: 82 34% 45%; /* Lighter Olive for dark */
+    --secondary-foreground: 260 50% 98%;
+    --muted: 20 17% 30%;
+    --muted-foreground: 10 25% 65%;
+    --accent: 82 34% 39%;
+    --accent-foreground: 48 33% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 17% 30%;
+    --input: 20 17% 30%;
+    --ring: 19 56% 53%;
+  }
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+
+  /* Custom Scrollbar Styling */
+  ::-webkit-scrollbar {
+    width: 12px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #3E2723; /* darkBrown */
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: #C86B46; /* terracotta */
+    border-radius: 20px;
+    border: 3px solid #3E2723; /* darkBrown */
+  }
+  
+  body.light-scrollbar::-webkit-scrollbar-track {
+    background: #F5F2EA; /* cream */
+  }
+
+  body.light-scrollbar::-webkit-scrollbar-thumb {
+    border: 3px solid #F5F2EA; /* cream */
+  }
+}
+
+body {
+  background-color: #F5F2EA;
+  font-family: sans-serif;
+  color: #3E2723;
+}
